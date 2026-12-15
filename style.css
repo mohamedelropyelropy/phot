@@ -15,17 +15,16 @@ nav{
 }
 /* تنسيق معرض الصور */
 .gallery {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
     gap: 10px;
     margin-top: 20px;
 }
 
 /* تنسيق الحاويات الفردية للصور */
 .image-container {
-    width: 200px;
-    height: 200px;
+    width: 100px;
+    height: 120px;
     overflow: hidden;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
