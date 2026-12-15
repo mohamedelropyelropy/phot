@@ -86,6 +86,32 @@
     <footer>
         <p>&#128248; 2027 Your photo</p>
     </footer>
+    <div style="text-align:center; background:white; padding:20px; border-radius:20px; margin:20px;">
+  <h2 style="color:#2b0a3d;">احجز سيشن 📸</h2>
+  <input id="name" placeholder="اسمك" style="width:90%; padding:12px; margin:5px; border-radius:10px; border:1px solid #ccc;">
+  <br>
+  <input id="date" type="date" style="width:90%; padding:12px; margin:5px; border-radius:10px; border:1px solid #ccc;">
+  <br>
+  <select id="type" style="width:90%; padding:12px; margin:5px; border-radius:10px;">
+    <option>سيشن عادي</option>
+    <option>سيشن فرح</option>
+    <option>سيشن خطوبة</option>
+    <option>سيشن عيد ميلاد</option>
+  </select>
+  <br>
+  <button onclick="book()" style="background:#25D366; color:white; padding:15px 30px; border:none; border-radius:20px; font-weight:bold; margin-top:10px;">احجز على واتساب</button>
+</div>
+
+<script>
+function book(){
+  let n = document.getElementById('name').value;
+  let d = document.getElementById('date').value;
+  let t = document.getElementById('type').value;
+  let msg = "اهلا يا هيما، انا " + n + " عايز احجز " + t + " يوم " + d;
+  window.open("https://wa.me/201125440982?text=" + encodeURIComponent(msg));
+}
+</script>
+
     <script src="cc.js"></script>
 </body>
 </html>
